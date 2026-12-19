@@ -1,14 +1,20 @@
 # Google Dork Generator
 
-Structured query builder for advanced infrastructure reconnaissance and passive entity discovery.
+A Python utility for constructing Google search queries from supported operators and reusable investigation presets.
 
-[Launch Dork Generator](https://theosintvault.io)
+## Run
 
-## Core Capabilities
-* Logic Stacking: Automated construction of complex Boolean and advanced search operators.
-* Surface Mapping: Targeted dorks for cloud storage, public directories, and exposed metadata.
-* Efficiency: Eliminates syntax errors in high-level investigative queries.
+```sh
+python google_dork_generator.py list-operators
+python google_dork_generator.py list-presets
+python google_dork_generator.py apply-preset admin_discovery example.org
+```
 
-## Technical Specifications
-* Language: Structured Query Logic
-* Updates: 2026 Operator Schema
+Use the Python class directly to build queries from operator dictionaries. Unsupported operators and missing values raise `ValueError`.
+
+## Test
+
+```sh
+python -m pip install pytest
+pytest
+```
