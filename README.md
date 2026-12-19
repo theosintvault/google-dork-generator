@@ -1,20 +1,11 @@
 # Google Dork Generator
 
-A Python utility for constructing Google search queries from supported operators and reusable investigation presets.
+The Python implementation is in `google_dork_generator.py`. It provides preset construction, operator-based query building, category lookup, and JSON or text export.
 
-## Run
+## Requirements
 
-```sh
-python google_dork_generator.py list-operators
-python google_dork_generator.py list-presets
-python google_dork_generator.py apply-preset admin_discovery example.org
-```
+Python 3.10 or later. The Multi-Search Launcher also requires `aiohttp` (`python -m pip install aiohttp`).
 
-Use the Python class directly to build queries from operator dictionaries. Unsupported operators and missing values raise `ValueError`.
+## Source
 
-## Test
-
-```sh
-python -m pip install pytest
-pytest
-```
+The implementation is in the Python module at the repository root. Import the module to use its class API, or run the documented CLI commands where provided.
