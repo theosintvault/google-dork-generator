@@ -5,8 +5,7 @@ from datetime import datetime
 
 class GoogleDorkGenerator:
     """
-    Google Dork Generator: Query Construction Utility
-    Assembles precision search strings for advanced web intelligence.
+    Builds search queries from Google operators and preset templates.
     """
     
     def __init__(self):
