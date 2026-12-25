@@ -118,7 +118,7 @@ class GoogleDorkGenerator:
         }
     
     def _load_dork_library(self) -> List[Dict]:
-        """Load verified example dorks."""
+        """Load example search queries."""
         return [
             {
                 "category": "admin_panels",
